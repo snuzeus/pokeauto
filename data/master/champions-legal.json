@@ -2,7 +2,7 @@
   "season": 8,
   "rule": 10,
   "regulation": "M-B",
-  "source_updated_at": "2026-11-27",
+  "source_updated_at": "2026-12-01",
   "pokemonKeys": [
     "0003-00",
     "0003-01",
@@ -527,5 +527,5 @@
     "yacheberry",
     "zoomlens"
   ],
-  "synced_at": "2026-11-29T23:56:30.355Z"
+  "synced_at": "2026-12-01T08:29:01.420Z"
 }
